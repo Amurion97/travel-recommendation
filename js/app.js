@@ -108,7 +108,6 @@ document.addEventListener("DOMContentLoaded", () => {
                 src="${item.imageUrl}" 
                 alt="${item.name}" 
                 class="rec-image" 
-                loading="lazy"
                 onerror="this.src='./images/hero.jpg'"
               >
               ${timeHtml}
