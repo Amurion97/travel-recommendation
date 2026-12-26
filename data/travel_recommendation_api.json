@@ -1,0 +1,86 @@
+{
+  "countries": [
+    {
+      "id": 1,
+      "name": "Australia",
+      "cities": [
+        {
+          "name": "Sydney, Australia",
+          "imageUrl": "images/sydney.jpg",
+          "description": "A stunning coastal metropolis famous for its iconic Sydney Opera House, Harbour Bridge, and sparkling golden beaches.",
+          "timeZone": "Australia/Sydney"
+        },
+        {
+          "name": "Melbourne, Australia",
+          "imageUrl": "images/melbourne.jpg",
+          "description": "Australia's cultural capital, celebrated for its vibrant laneways, world-class coffee culture, street art, and eclectic culinary scene.",
+          "timeZone": "Australia/Melbourne"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Japan",
+      "cities": [
+        {
+          "name": "Tokyo, Japan",
+          "imageUrl": "images/tokyo.jpg",
+          "description": "A dynamic metropolis where futuristic neon skyscrapers meet serene historic shrines, renowned for cutting-edge technology and gourmet dining.",
+          "timeZone": "Asia/Tokyo"
+        },
+        {
+          "name": "Kyoto, Japan",
+          "imageUrl": "images/kyoto.jpg",
+          "description": "The ancient cultural heart of Japan, home to thousands of classical Buddhist temples, peaceful Zen gardens, and traditional wooden tea houses.",
+          "timeZone": "Asia/Tokyo"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Brazil",
+      "cities": [
+        {
+          "name": "Rio de Janeiro, Brazil",
+          "imageUrl": "images/rio.jpg",
+          "description": "A breathtaking seaside city framed by verdant mountains, world-famous Copacabana and Ipanema beaches, and the majestic Christ the Redeemer.",
+          "timeZone": "America/Sao_Paulo"
+        },
+        {
+          "name": "São Paulo, Brazil",
+          "imageUrl": "images/sao-paulo.jpg",
+          "description": "South America's largest metropolis, buzzing with innovative art galleries, architectural landmarks, and an internationally acclaimed gastronomy scene.",
+          "timeZone": "America/Sao_Paulo"
+        }
+      ]
+    }
+  ],
+  "temples": [
+    {
+      "id": 1,
+      "name": "Angkor Wat, Cambodia",
+      "imageUrl": "images/angkor-wat.jpg",
+      "description": "The world's largest religious monument, an awe-inspiring 12th-century temple complex reflecting the pinnacle of classical Khmer architecture."
+    },
+    {
+      "id": 2,
+      "name": "Kiyomizu-dera, Japan",
+      "imageUrl": "images/kiyomizu-dera.jpg",
+      "description": "An iconic Buddhist temple founded in 778 AD in eastern Kyoto, celebrated for its massive wooden stage overlooking cherry blossoms and maple trees."
+    }
+  ],
+  "beaches": [
+    {
+      "id": 1,
+      "name": "Bora Bora, French Polynesia",
+      "imageUrl": "images/bora-bora.jpg",
+      "description": "A tropical paradise centered around a dormant volcano, surrounded by crystal-clear turquoise lagoons and luxurious overwater bungalows."
+    },
+    {
+      "id": 2,
+      "name": "Whitehaven Beach, Australia",
+      "imageUrl": "images/whitehaven.jpg",
+      "description": "An immaculate seven-kilometer stretch along Whitsunday Island, renowned worldwide for its 98% pure white silica sand and pristine azure waters."
+    }
+  ]
+}

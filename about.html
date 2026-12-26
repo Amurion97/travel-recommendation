@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Wayfarer Travel Recommendation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <!-- Site Header & Navigation Bar (6 Points) -->
+  <header class="site-header" role="banner">
+    <div class="header-container">
+      <a href="./index.html" class="brand-link" aria-label="Wayfarer Travel Home">
+        <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"></circle>
+          <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+        </svg>
+        <span>Wayfarer</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu">
+          <li><a href="./index.html" class="nav-link">Home</a></li>
+          <li><a href="./about.html" class="nav-link" aria-current="page">About Us</a></li>
+          <li><a href="./contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="search-wrapper">
+        <search>
+          <form id="search-form" class="search-form" role="search" action="./index.html" method="GET">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <label for="search-input" class="visually-hidden">Enter a destination or keyword</label>
+            <input 
+              type="search" 
+              id="search-input" 
+              name="q" 
+              class="search-input" 
+              placeholder="Enter destination or keyword..." 
+              autocomplete="off"
+            >
+            <button type="submit" id="search-btn" class="btn btn-search">Search</button>
+            <button type="button" id="reset-btn" class="btn btn-reset">Clear</button>
+          </form>
+        </search>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content: About Us Elements (2 Points) -->
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="page-hero-container">
+        <p class="page-eyebrow">Our Story & Heritage</p>
+        <h1 class="page-title">Connecting Travelers to Extraordinary Places</h1>
+        <p class="page-lead">
+          At Wayfarer, we believe travel transcends routine sightseeing. We combine deep local insights with curated recommendations to inspire authentic, memorable journeys across the globe.
+        </p>
+      </div>
+    </section>
+
+    <div class="page-content">
+      <div class="about-section">
+        
+        <!-- Story & Mission Grid -->
+        <div class="story-grid">
+          <div class="story-card">
+            <h2 class="section-heading">Our Purpose & Mission</h2>
+            <p class="story-text">
+              Founded in 2024 by passionate global wanderers, Wayfarer was created to solve a common traveler's dilemma: endless generic listicles with little authentic perspective. We wanted to build a simple, responsive portal where travelers can discover curated recommendations for serene beaches, historic sacred temples, and iconic countries.
+            </p>
+            <p class="story-text">
+              Every destination featured in our system is vetted for cultural significance, natural beauty, and traveler experience, paired with real-time local timezone information to make planning effortless.
+            </p>
+          </div>
+
+          <div class="story-card">
+            <h2 class="section-heading">Core Guiding Values</h2>
+            <div class="values-grid">
+              <div class="value-item">
+                <h3 class="value-title">Authentic Discovery</h3>
+                <p class="value-desc">Highlighting destinations that celebrate true regional culture, architecture, and natural wonders.</p>
+              </div>
+              <div class="value-item">
+                <h3 class="value-title">Sustainable Journey</h3>
+                <p class="value-desc">Promoting respectful tourism that preserves ancient heritage and protects fragile coastal ecosystems.</p>
+              </div>
+              <div class="value-item">
+                <h3 class="value-title">Precision Planning</h3>
+                <p class="value-desc">Delivering accurate local time, location details, and intuitive search tools for seamless exploration.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Team Section -->
+        <section aria-labelledby="team-heading">
+          <div class="team-header">
+            <p class="page-eyebrow">The Wayfarer Collective</p>
+            <h2 id="team-heading" class="section-heading">Meet Our Leadership Team</h2>
+            <p class="story-text">
+              Our team of travel writers, cultural historians, and software engineers work together to curate the world's most compelling travel experiences.
+            </p>
+          </div>
+
+          <div class="team-grid">
+            <article class="team-card">
+              <img class="team-avatar" src="./images/team-jack.jpg" alt="Photo of Jack Nguyen">
+              <h3 class="team-name">Jack Nguyen</h3>
+              <p class="team-role">Founder & Chief Explorer</p>
+              <p class="team-bio">
+                A veteran traveler who has explored over 45 countries, Jack leads product vision and destination curation at Wayfarer.
+              </p>
+            </article>
+
+            <article class="team-card">
+              <img class="team-avatar" src="./images/team-elena.jpg" alt="Photo of Elena Rostova">
+              <h3 class="team-name">Elena Rostova</h3>
+              <p class="team-role">Head of Cultural Heritage</p>
+              <p class="team-bio">
+                An archaeologist and author specializing in Southeast Asian and Japanese historic architecture and temple conservation.
+              </p>
+            </article>
+
+            <article class="team-card">
+              <img class="team-avatar" src="./images/team-marcus.jpg" alt="Photo of Marcus Davies">
+              <h3 class="team-name">Marcus Davies</h3>
+              <p class="team-role">Coastal & Beach Specialist</p>
+              <p class="team-bio">
+                A marine biologist and photographer dedicated to surveying the most pristine lagoons and coastal marine sanctuaries worldwide.
+              </p>
+            </article>
+
+            <article class="team-card">
+              <img class="team-avatar" src="./images/team-sofia.jpg" alt="Photo of Sofia Alcantara">
+              <h3 class="team-name">Sofia Alcantara</h3>
+              <p class="team-role">Global Experience Director</p>
+              <p class="team-bio">
+                Specializes in bespoke urban itineraries, Latin American gastronomy, and regional traveler logistics.
+              </p>
+            </article>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-container">
+      <p>&copy; 2026 Wayfarer Travel Recommendation App. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="./about.html">About Us</a>
+        <a href="./contact.html">Contact Us</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>

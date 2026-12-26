@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wayfarer | Travel Recommendation Web Application</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <!-- Site Header & Navigation Bar (6 Points) -->
+  <header class="site-header" role="banner">
+    <div class="header-container">
+      <a href="./index.html" class="brand-link" aria-label="Wayfarer Travel Home">
+        <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"></circle>
+          <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+        </svg>
+        <span>Wayfarer</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu">
+          <li><a href="./index.html" class="nav-link" aria-current="page">Home</a></li>
+          <li><a href="./about.html" class="nav-link">About Us</a></li>
+          <li><a href="./contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="search-wrapper">
+        <search>
+          <form id="search-form" class="search-form" role="search" action="./index.html" method="GET">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <label for="search-input" class="visually-hidden">Enter a destination or keyword</label>
+            <input 
+              type="search" 
+              id="search-input" 
+              name="q" 
+              class="search-input" 
+              placeholder="Enter destination or keyword..." 
+              autocomplete="off"
+            >
+            <button type="submit" id="search-btn" class="btn btn-search">Search</button>
+            <button type="button" id="reset-btn" class="btn btn-reset">Clear</button>
+          </form>
+        </search>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content: Hero & Travel Recommendation (4 Points) -->
+  <main id="main-content">
+    <section class="hero-wrapper" aria-label="Welcome and Destination Search">
+      <div class="hero-container">
+        <div id="hero-layout" class="hero-layout">
+          
+          <!-- Left Hero Intro Content -->
+          <article class="hero-content">
+            <nav class="hero-social-bar" aria-label="Social media channels">
+              <a href="https://twitter.com" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Wayfarer on Twitter">
+                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                </svg>
+              </a>
+              <a href="https://facebook.com" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Wayfarer on Facebook">
+                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                </svg>
+              </a>
+              <a href="https://instagram.com" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Wayfarer on Instagram">
+                <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </a>
+              <a href="https://youtube.com" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Wayfarer on YouTube">
+                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                </svg>
+              </a>
+            </nav>
+
+            <span class="hero-eyebrow">Explore Dream Destinations</span>
+            <h1 class="hero-title">Your Journey Begins With Wayfarer</h1>
+            <p class="hero-description">
+              Welcome to Wayfarer, your intelligent travel recommendation companion. Whether you seek sun-drenched tropical beaches, majestic ancient temples, or vibrant global cityscapes, we curate world-class itineraries tailored to your wanderlust. Use the search bar above to discover recommendations for beaches, temples, or countries.
+            </p>
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+              <a href="#results-container" class="hero-cta-btn" id="hero-explore-btn">
+                <span>Explore Destinations</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+              <button type="button" class="btn btn-reset" style="padding: 0.85rem 1.85rem; font-size: 1rem;" onclick="alert('Booking feature coming soon! Please use the Contact Us page to reserve custom tours.')">
+                Book Now
+              </button>
+            </div>
+          </article>
+
+          <!-- Right Recommendation Results Area (Dynamically Rendered) -->
+          <section id="results-wrapper" class="results-wrapper" aria-live="polite" aria-label="Search Recommendations">
+            <div id="results-container" class="results-container">
+              <!-- Search results cards will be injected here via app.js -->
+            </div>
+          </section>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-container">
+      <p>&copy; 2026 Wayfarer Travel Recommendation App. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="./index.html">Home</a>
+        <a href="./about.html">About Us</a>
+        <a href="./contact.html">Contact Us</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>
